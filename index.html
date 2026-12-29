@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Coached by Sof | Personal Training Holmes Chapel &amp; Online Coaching</title>
+    <meta
+      name="description"
+      content="Sofia Tzourou — Coached by Sof. Personal training in Holmes Chapel, Cheshire, plus online coaching for busy people, HYROX and first-race runners. Book a free consult."
+    />
+    <meta name="theme-color" content="#1F1F20" />
+    <link rel="canonical" href="https://coached-by-sof-preview.vercel.app/" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/img/apple-touch.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Coached by Sof | Personal Training &amp; Online Coaching" />
+    <meta
+      property="og:description"
+      content="In-person PT in Holmes Chapel, Cheshire — and online coaching built around your life. Train with Sof."
+    />
+    <meta property="og:image" content="./assets/img/og-hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Coached by Sof" />
+    <meta
+      name="twitter:description"
+      content="Personal training in Holmes Chapel &amp; online coaching with Sofia Tzourou."
+    />
+    <meta name="twitter:image" content="./assets/img/og-hero.jpg" />
+    <link rel="preload" href="./assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/outfit-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/img/hero-01-1080.webp" as="image" type="image/webp" imagesrcset="./assets/img/hero-01-640.webp 640w, ./assets/img/hero-01-1080.webp 1080w" imagesizes="100vw" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header site-header--hero" data-header>
+      <a class="wordmark" href="#top" aria-label="Coached by Sof home">
+        <span class="wordmark__coached">Coached</span>
+        <span class="wordmark__by">by</span>
+        <span class="wordmark__sof">Sof</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="#story" data-nav-link>Story</a>
+        <a href="#services" data-nav-link>Training</a>
+        <a href="#online" data-nav-link>Online</a>
+        <a href="#faq" data-nav-link>FAQ</a>
+        <a href="#enquire" data-nav-link>Enquire</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-overlay" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <div class="nav-overlay" id="nav-overlay" hidden>
+      <nav aria-label="Mobile">
+        <a href="#story" data-nav-link>My story</a>
+        <a href="#train" data-nav-link>Train with me</a>
+        <a href="#services" data-nav-link>Ways to train</a>
+        <a href="#online" data-nav-link>Online coaching</a>
+        <a href="#results" data-nav-link>The work</a>
+        <a href="#faq" data-nav-link>FAQ</a>
+        <a href="#enquire" data-nav-link>Enquire</a>
+      </nav>
+      <p class="nav-overlay__meta">
+        Holmes Chapel · Cheshire<br />
+        <a href="https://www.instagram.com/coachedbysof/" target="_blank" rel="noopener noreferrer">@coachedbysof</a>
+      </p>
+    </div>
+
+    <div class="mobile-cta" aria-label="Quick actions">
+      <a class="btn btn--primary" href="#enquire">Free consult</a>
+      <a class="btn btn--ghost" href="#online">Online coaching</a>
+    </div>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="top" aria-label="Introduction">
+        <div class="hero__media">
+          <picture>
+            <source
+              type="image/webp"
+              srcset="./assets/img/hero-01-640.webp 640w, ./assets/img/hero-01-1080.webp 1080w"
+              sizes="100vw"
+            />
+            <img
+              src="./photos/hero-01.jpg"
+              alt="Sofia Tzourou in the gym, pink sports bra and white shorts, facing camera"
+              width="1080"
+              height="1440"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </picture>
+          <div class="hero__scrim" aria-hidden="true"></div>
+        </div>
+        <div class="hero__content">
+          <p class="hero__location">Holmes Chapel · Cheshire</p>
+          <h1 class="headline">Train with someone who’s <em>been through it.</em></h1>
+          <p class="lede">
+            In-person personal training near you — and online coaching that fits around real life.
+            I’m Sof. Let’s build something that lasts.
+          </p>
+          <div class="hero__ctas">
+            <a class="btn btn--blush" href="#enquire">Book a free consult</a>
+            <a class="btn btn--light" href="#online">See online coaching</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTRO -->
+      <section class="intro-strip" aria-label="At a glance">
+        <div class="container intro-strip__grid">
+          <div data-reveal>
+            <h2>In person</h2>
+            <p>1:1 sessions in Holmes Chapel — strength, conditioning and the accountability that sticks.</p>
+          </div>
+          <div data-reveal>
+            <h2>Online</h2>
+            <p>A personalised programme in an app, weekly check-ins and messaging support — wherever you train.</p>
+          </div>
+          <div data-reveal>
+            <h2>Hybrid</h2>
+            <p>Face-to-face when it matters, online coaching in between. Best of both.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STORY -->
+      <section class="section story" id="story">
+        <div class="container split split--reverse split--story">
+          <div class="story__copy" data-reveal>
+            <p class="eyebrow">My story</p>
+            <h2 class="headline">From the mat to <em>coaching you.</em></h2>
+            <p>
+              I started taekwondo at seven in Greece. After moving to the UK I competed internationally
+              and made the GBR Junior National Team — until I ruptured my left ACL at fourteen, then later
+              my right. Competitive taekwondo ended. The drive didn’t.
+            </p>
+            <p>
+              That comeback is why I coach. I know what it takes to rebuild when everything feels off.
+              Now I’m training for my second HYROX, with my first marathon next year — and I help people
+              find their own version of strong.
+            </p>
+            <p>
+              Level 2 Fitness Instructor. Level 3 Personal Trainer. Specialisms in strength, cardio
+              conditioning, fat loss and body recomposition, martial arts and HIIT.
+            </p>
+            <div class="story__creds" aria-label="Specialisms">
+              <span class="chip">Strength</span>
+              <span class="chip">Cardio</span>
+              <span class="chip">Fat loss</span>
+              <span class="chip">Martial arts</span>
+              <span class="chip">HIIT</span>
+              <span class="chip">HYROX</span>
+            </div>
+          </div>
+          <div class="story__stack" data-reveal="slow">
+            <div class="media-frame">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="./assets/img/owner-01-640.webp 640w, ./assets/img/owner-01-1080.webp 1080w"
+                  sizes="(max-width: 899px) 92vw, 420px"
+                />
+                <img
+                  src="./photos/owner-01-taekwondo-portrait-DcQjQQYtdxk.jpg"
+                  alt="Sofia in a taekwondo dobok, holding a red headguard"
+                  width="1080"
+                  height="1440"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <div class="media-frame">
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="./assets/img/recovery-knee-640.webp 640w, ./assets/img/recovery-knee-1080.webp 1080w"
+                  sizes="(max-width: 899px) 92vw, 280px"
+                />
+                <img
+                  src="./photos/extras/extra-recovery-knee-brace-DcQjQHbDUpy.jpg"
+                  alt="Close-up of a braced knee during recovery"
+                  width="720"
+                  height="960"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRAIN / VIDEO -->
+      <section class="section train" id="train">
+        <div class="container train__layout">
+          <div data-reveal>
+            <p class="eyebrow">Train with me</p>
+            <h2 class="headline">Show up. <em>I’ll meet you there.</em></h2>
+            <p class="lede">
+              Sessions that feel purposeful — not random workouts. Whether we’re under the same roof
+              or you’re following a plan from home, the standard stays high.
+            </p>
+            <ul class="train__points">
+              <li>
+                <span class="tick" aria-hidden="true">✓</span>
+                <div>
+                  <strong>Programming with intent</strong>
+                  Built around your goal, your diary and where your body is right now.
+                </div>
+              </li>
+              <li>
+                <span class="tick" aria-hidden="true">✓</span>
+                <div>
+                  <strong>Form that protects you</strong>
+                  Clear cues, form-check videos online, and real attention in person.
+                </div>
+              </li>
+              <li>
+                <span class="tick" aria-hidden="true">✓</span>
+                <div>
+                  <strong>Progress you can feel</strong>
+                  Monthly reviews so we adjust, celebrate and keep moving.
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div data-reveal="slow">
+            <div class="video-shell">
+              <video
+                class="train-video"
+                poster="./assets/img/video-poster-640.webp"
+                preload="metadata"
+                muted
+                loop
+                playsinline
+                autoplay
+                aria-label="Sofia training upper body outdoors"
+              >
+                <source src="./assets/video/training-session-01.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section services" id="services">
+        <div class="container">
+          <div data-reveal>
+            <p class="eyebrow">Ways to train</p>
+            <h2 class="headline">Pick the path that <em>fits your life.</em></h2>
+            <p class="lede">No prices on this preview — enquire for pricing, or start with a free consult.</p>
+          </div>
+          <div class="services__grid">
+            <article class="service" data-reveal>
+              <div class="service__bg">
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcset="./assets/img/training-06-640.webp 640w, ./assets/img/training-06-1080.webp 1080w"
+                    sizes="(max-width: 899px) 92vw, 33vw"
+                  />
+                  <img
+                    src="./photos/training-06-squat-rack-mirror-Dc9INDVNvsw.jpg"
+                    alt="Sofia in the gym framed by a squat rack"
+                    width="1080"
+                    height="1440"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <h3>In-person PT</h3>
+              <p>
+                1:1 personal training in Holmes Chapel, Cheshire. Strength, conditioning, fat loss
+                and sport prep — with me right there.
+              </p>
+              <a class="btn btn--light" href="#enquire">Enquire for pricing</a>
+            </article>
+
+            <article class="service service--featured" data-reveal>
+              <span class="service__tag">New offer</span>
+              <div class="service__bg">
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcset="./assets/img/owner-09-640.webp 640w, ./assets/img/owner-09-1080.webp 1080w"
+                    sizes="(max-width: 899px) 92vw, 33vw"
+                  />
+                  <img
+                    src="./photos/owner-09-fitness-studio-headset-DYczPbatrJy.jpg"
+                    alt="Sofia in a fitness studio wearing a headset microphone"
+                    width="1080"
+                    height="1440"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <h3>Online coaching</h3>
+              <p>
+                Your programme in an app, weekly check-ins, form-check videos, nutrition guidance
+                and messaging support — no commute required.
+              </p>
+              <a class="btn btn--blush" href="#online">How it works</a>
+            </article>
+
+            <article class="service" data-reveal>
+              <div class="service__bg">
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcset="./assets/img/action-05-640.webp 640w, ./assets/img/action-05-1080.webp 1080w"
+                    sizes="(max-width: 899px) 92vw, 33vw"
+                  />
+                  <img
+                    src="./photos/action-05-running-selfie-white-DbA68zENMwP.jpg"
+                    alt="Sofia on a run outdoors in white training kit"
+                    width="1080"
+                    height="1440"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <h3>Hybrid</h3>
+              <p>
+                Face-to-face sessions when you want hands-on coaching, plus online support between
+                visits. Consistency without the all-or-nothing.
+              </p>
+              <a class="btn btn--light" href="#enquire">Free consult</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ONLINE DEEP DIVE -->
+      <section class="section online" id="online">
+        <div class="container">
+          <div data-reveal>
+            <p class="eyebrow">Online coaching</p>
+            <h2 class="headline">Coaching that travels <em>with you.</em></h2>
+            <p class="lede">
+              Not a PDF dumped in your inbox. A real coaching relationship — structured, personal
+              and ready when you are. Ideal if you’re outside Cheshire, juggling a busy week, or
+              building toward a race.
+            </p>
+          </div>
+
+          <div class="online__grid">
+            <div data-reveal>
+              <h3 class="sr-only">What you get</h3>
+              <p class="eyebrow" style="color: var(--blush)">What you get</p>
+              <ul class="offer-list">
+                <li>
+                  <span aria-hidden="true">01</span>
+                  <div><strong>Personalised programme in an app</strong> — sessions planned for your goal, equipment and schedule.</div>
+                </li>
+                <li>
+                  <span aria-hidden="true">02</span>
+                  <div><strong>Weekly check-ins</strong> — so we catch what’s working and tweak what isn’t.</div>
+                </li>
+                <li>
+                  <span aria-hidden="true">03</span>
+                  <div><strong>Form-check videos</strong> — send a clip, get clear feedback before the next set.</div>
+                </li>
+                <li>
+                  <span aria-hidden="true">04</span>
+                  <div><strong>Nutrition guidance</strong> — practical habits that fit your life, not a crash diet.</div>
+                </li>
+                <li>
+                  <span aria-hidden="true">05</span>
+                  <div><strong>Messaging support</strong> — questions answered between sessions, not left hanging.</div>
+                </li>
+                <li>
+                  <span aria-hidden="true">06</span>
+                  <div><strong>Monthly reviews</strong> — progress, priorities and the next block of training.</div>
+                </li>
+              </ul>
+
+              <p class="eyebrow" style="margin-top: 2.25rem; color: var(--blush)">How it works</p>
+              <ol class="steps">
+                <li>
+                  <div>
+                    <strong>Free consult</strong>
+                    <p>We talk goals, history, kit and how many days you can realistically train.</p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <strong>Your plan lands in the app</strong>
+                    <p>Warm-ups, lifts, conditioning and notes — ready for your first session.</p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <strong>Train, check in, adjust</strong>
+                    <p>Weekly touchpoints and form checks keep you progressing without guessing.</p>
+                  </div>
+                </li>
+                <li>
+                  <div>
+                    <strong>Monthly review</strong>
+                    <p>We look at the data, celebrate the wins and set the next focus.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <aside class="online__aside" data-reveal="slow">
+              <div class="media-frame">
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcset="./assets/img/action-01-640.webp 640w, ./assets/img/action-01-1080.webp 1080w"
+                    sizes="(max-width: 899px) 92vw, 420px"
+                  />
+                  <img
+                    src="./photos/action-01-elliptical-selfie-DcqcIBttRba.jpg"
+                    alt="Sofia training on a cardio machine with headphones"
+                    width="1080"
+                    height="1440"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <p class="eyebrow" style="color: var(--blush)">Who it’s for</p>
+              <div class="audience">
+                <div class="audience__item">
+                  <strong>Busy people</strong>
+                  <p>You want structure without rearranging your whole week for the gym.</p>
+                </div>
+                <div class="audience__item">
+                  <strong>Outside Cheshire</strong>
+                  <p>Same coaching standard — just delivered wherever you train.</p>
+                </div>
+                <div class="audience__item">
+                  <strong>HYROX &amp; first-race runners</strong>
+                  <p>Build capacity with a plan that respects the race calendar.</p>
+                </div>
+              </div>
+              <div class="btn-row" style="margin-top: 1.5rem">
+                <a class="btn btn--blush" href="#enquire">Enquire for pricing</a>
+                <a
+                  class="btn btn--ghost"
+                  style="border-color: rgba(230, 227, 235, 0.28); color: var(--off)"
+                  href="https://www.instagram.com/coachedbysof/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >DM on Instagram</a
+                >
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section class="section gallery" id="gallery" aria-label="Photo gallery">
+        <div class="container gallery__head" data-reveal>
+          <div>
+            <p class="eyebrow">The work</p>
+            <h2 class="headline" style="font-size: clamp(2rem, 5vw, 3.2rem)">Training, racing, <em>showing up.</em></h2>
+          </div>
+          <p class="gallery__hint">Swipe →</p>
+        </div>
+        <div class="gallery-rail" tabindex="0" aria-label="Scrollable photo strip">
+          <figure>
+            <div class="media-frame">
+              <picture>
+                <source type="image/webp" srcset="./assets/img/hero-02-640.webp 640w, ./assets/img/hero-02-1080.webp 1080w" sizes="280px" />
+                <img src="./photos/hero-02-pink-top-back-view-DV_EeaIkz3h.jpg" alt="Sofia looking over her shoulder in pink training kit" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </figure>
+          <figure>
+            <div class="media-frame">
+              <picture>
+                <source type="image/webp" srcset="./assets/img/hero-03-640.webp 640w, ./assets/img/hero-03-1080.webp 1080w" sizes="280px" />
+                <img src="./photos/hero-03-pink-top-full-length-DV_EecvE1dF.jpg" alt="Sofia full-length portrait in the gym" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </figure>
+          <figure>
+            <div class="media-frame">
+              <picture>
+                <source type="image/webp" srcset="./assets/img/hero-04-640.webp 640w, ./assets/img/hero-04-1080.webp 1080w" sizes="280px" />
+                <img src="./photos/hero-04-pink-top-side-flex-DV_Eee0E2kc.jpg" alt="Sofia side flex in pink sports bra" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </figure>
+          <figure>
+            <div class="media-frame">
+              <picture>
+                <source type="image/webp" srcset="./assets/img/action-03-640.webp 640w, ./assets/img/action-03-1080.webp 1080w" sizes="280px" />
+                <img src="./photos/action-03-running-selfie-grey-Dc9IMkJNDFd.jpg" alt="Sofia running outdoors in grey kit" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </figure>
+          <figure>
+            <div class="media-frame">
+              <picture>
+                <source type="image/webp" srcset="./assets/img/action-07-640.webp 640w, ./assets/img/action-07-1080.webp 1080w" sizes="280px" />
+                <img src="./photos/action-07-gym-floor-selfie-DXzXihGjcHh.jpg" alt="Sofia on the gym floor in white and pink kit" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </figure>
+          <figure>
+            <div class="media-frame">
+              <picture>
+                <source type="image/webp" srcset="./assets/img/owner-02-640.webp 640w, ./assets/img/owner-02-1080.webp 1080w" sizes="280px" />
+                <img src="./photos/owner-02-changing-room-mirror-DeHlY84tf4f.jpg" alt="Sofia changing-room mirror selfie" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </figure>
+          <figure>
+            <div class="media-frame">
+              <picture>
+                <source type="image/webp" srcset="./assets/img/owner-10-640.webp 640w, ./assets/img/owner-10-1080.webp 1080w" sizes="280px" />
+                <img src="./photos/owner-10-outdoor-selfie-black-lime-DXzXiBeDVy7.jpg" alt="Sofia outdoors in black and lime training kit" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </figure>
+          <figure>
+            <div class="media-frame">
+              <picture>
+                <source type="image/webp" srcset="./assets/img/action-02-640.webp 640w, ./assets/img/action-02-1080.webp 1080w" sizes="280px" />
+                <img src="./photos/action-02-running-selfie-road-DcQjQTWNrlb.jpg" alt="Sofia running on a road" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </figure>
+          <figure>
+            <div class="media-frame">
+              <picture>
+                <source type="image/webp" srcset="./assets/img/owner-07-640.webp 640w, ./assets/img/owner-07-1080.webp 1080w" sizes="280px" />
+                <img src="./photos/owner-07-changing-room-pink-shorts-DY7GDLzNzqX.jpg" alt="Sofia in pink shorts under purple changing-room light" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </figure>
+          <figure>
+            <div class="media-frame">
+              <picture>
+                <source type="image/webp" srcset="./assets/img/action-04-640.webp 640w, ./assets/img/action-04-1080.webp 1080w" sizes="280px" />
+                <img src="./photos/action-04-elliptical-pink-shorts-DbA68N7NV91.jpg" alt="Sofia on a cardio machine in pink shorts" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- RESULTS -->
+      <section class="section results" id="results">
+        <div class="container">
+          <div data-reveal>
+            <p class="eyebrow">What training with me looks like</p>
+            <h2 class="headline">Your results could <em>live here.</em></h2>
+            <p class="lede">
+              I don’t invent testimonials. What I can show you is the work — road miles, gym sessions,
+              race prep and the daily discipline behind it. When you’re ready, your progress joins that story.
+            </p>
+          </div>
+          <div class="results__grid">
+            <div class="tile" data-reveal>
+              <picture>
+                <source type="image/webp" srcset="./assets/img/training-01-640.webp 640w, ./assets/img/training-01-1080.webp 1080w" sizes="(max-width: 699px) 92vw, 50vw" />
+                <img src="./photos/training-01-treadmill-pov-orange-shorts-Dca9616N3t9.jpg" alt="Treadmill training POV in orange shorts" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+              <span class="tile__label"> conditioning </span>
+            </div>
+            <div class="tile" data-reveal>
+              <picture>
+                <source type="image/webp" srcset="./assets/img/training-02-640.webp 640w, ./assets/img/training-02-1080.webp 1080w" sizes="(max-width: 699px) 45vw, 22vw" />
+                <img src="./photos/training-02-treadmill-lime-shorts-DcqcIpFNF8C.jpg" alt="Treadmill session in lime shorts" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+              <span class="tile__label"> pace work </span>
+            </div>
+            <div class="tile" data-reveal>
+              <picture>
+                <source type="image/webp" srcset="./assets/img/owner-03-640.webp 640w, ./assets/img/owner-03-1080.webp 1080w" sizes="(max-width: 699px) 45vw, 22vw" />
+                <img src="./photos/owner-03-running-selfie-street-DgFOKcLtXY_.jpg" alt="Sofia on a street run" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+              <span class="tile__label"> road miles </span>
+            </div>
+            <div class="tile" data-reveal>
+              <picture>
+                <source type="image/webp" srcset="./assets/img/action-06-640.webp 640w, ./assets/img/action-06-1080.webp 1080w" sizes="(max-width: 699px) 45vw, 22vw" />
+                <img src="./photos/action-06-woodland-walk-purple-DXzXifNjVvK.jpg" alt="Sofia on a woodland path in a weighted vest" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+              <span class="tile__label"> loaded walks </span>
+            </div>
+            <div class="tile" data-reveal>
+              <picture>
+                <source type="image/webp" srcset="./assets/img/owner-04-640.webp 640w, ./assets/img/owner-04-1080.webp 1080w" sizes="(max-width: 699px) 45vw, 22vw" />
+                <img src="./photos/owner-04-bedroom-mirror-black-back-Dapn6_HNC9v.jpg" alt="Sofia in black training kit" width="1080" height="1440" loading="lazy" decoding="async" />
+              </picture>
+              <span class="tile__label"> consistency </span>
+            </div>
+          </div>
+          <p class="results__note" data-reveal>
+            If you’re rebuilding after injury, starting fresh, or chasing a race — we’ll meet you where
+            you are and train forward from there.
+          </p>
+        </div>
+      </section>
+
+      <!-- KIT -->
+      <section class="kit" aria-label="Kit">
+        <div class="container">
+          <div class="kit__inner" data-reveal>
+            <p><strong>Wears DFYNE</strong> — kit I actually train in. No discount code on this preview.</p>
+            <a class="ig-link" href="https://www.instagram.com/coachedbysof/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              @coachedbysof
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section section--tight" id="faq">
+        <div class="container" style="max-width: 760px">
+          <div data-reveal>
+            <p class="eyebrow">FAQ</p>
+            <h2 class="headline" style="font-size: clamp(2rem, 5vw, 3.2rem)">Quick answers</h2>
+          </div>
+          <div class="faq-list" data-reveal>
+            <div class="faq-item is-open">
+              <button class="faq-q" type="button" aria-expanded="true">Do I need experience?</button>
+              <div class="faq-a">
+                No. Whether you’re new to the gym or already training, we start from where you are —
+                technique first, then intensity.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">Can online coaching actually work for me?</button>
+              <div class="faq-a">
+                Yes — if you’re happy to follow a plan and send the occasional form-check video.
+                You get a personalised programme, weekly check-ins and messaging support, so you’re
+                never guessing alone.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">Where do in-person sessions happen?</button>
+              <div class="faq-a">
+                In Holmes Chapel, Cheshire. We’ll confirm the exact venue and times on your free consult.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">What happens in the free consult?</button>
+              <div class="faq-a">
+                A chat about your goals, training history, schedule and preferred way to train
+                (in person, online or hybrid). No pressure — just clarity on what would suit you.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">Do you coach HYROX or running?</button>
+              <div class="faq-a">
+                Yes. I’m training for my second HYROX and my first marathon next year, and I coach
+                people preparing for races as well as general strength and conditioning.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">What’s the difference between hybrid and online?</button>
+              <div class="faq-a">
+                Online is fully remote. Hybrid mixes in-person sessions with online coaching between
+                visits — useful if you want hands-on coaching without needing to meet every week.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">How do I get started?</button>
+              <div class="faq-a">
+                Send an enquiry below or DM me on Instagram at @coachedbysof. Tell me whether you’re
+                thinking in-person, online or hybrid — and we’ll take it from there.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact" id="enquire">
+        <div class="container contact__grid">
+          <div data-reveal>
+            <p class="eyebrow">Enquire</p>
+            <h2 class="headline">Let’s talk about <em>your next chapter.</em></h2>
+            <p class="lede">
+              Tell me what you’re aiming for. I’ll come back with honest next steps — in person,
+              online or hybrid.
+            </p>
+            <p style="margin-top: 1.5rem">
+              <a class="ig-link" href="https://www.instagram.com/coachedbysof/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                DM me on Instagram
+              </a>
+            </p>
+          </div>
+
+          <div class="form-wrap" data-reveal>
+            <form id="enquire-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your name" />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@email.com" />
+                </div>
+                <div class="field">
+                  <label for="goal">I’m interested in</label>
+                  <select id="goal" name="goal" required>
+                    <option value="" disabled selected>Choose one</option>
+                    <option value="in-person">In-person PT (Holmes Chapel)</option>
+                    <option value="online">Online coaching</option>
+                    <option value="hybrid">Hybrid</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" required placeholder="Goals, experience, anything useful…"></textarea>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn--primary btn--block" type="submit">Send enquiry</button>
+                <a
+                  class="btn btn--ghost btn--block"
+                  href="https://www.instagram.com/coachedbysof/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >DM on Instagram</a
+                >
+              </div>
+              <p class="form-note">Preview form — messages aren’t sent from this page yet.</p>
+            </form>
+
+            <div class="form-success" hidden tabindex="-1">
+              <h3>Got it — thank you.</h3>
+              <p>
+                This is a preview site, so nothing was emailed. For a real reply, DM me on Instagram
+                and I’ll pick it up there.
+              </p>
+              <div class="btn-row">
+                <a
+                  class="btn btn--blush"
+                  href="https://www.instagram.com/coachedbysof/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Open Instagram</a
+                >
+                <button class="btn btn--ghost" type="button" data-reset-form>Send another</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <a class="wordmark" href="#top">
+          <span class="wordmark__coached">Coached</span>
+          <span class="wordmark__by">by</span>
+          <span class="wordmark__sof">Sof</span>
+        </a>
+        <a
+          class="footer-social"
+          href="https://www.instagram.com/coachedbysof/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Coached by Sof on Instagram"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+          @coachedbysof
+        </a>
+        <p class="footer-credit">
+          Website built by
+          <a href="https://halfpennydigital.co.uk/" target="_blank" rel="noopener noreferrer">Halfpenny Digital</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>
