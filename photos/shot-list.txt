@@ -1,8 +1,8 @@
 photos/shot-list.txt — Coached by Sof / Sofia Tzourou (@coachedbysof)
 Built 29 Dec 2026 (Europe/London).
-Images: instagram.com/p/<code>/media/?size=l, full portrait originals. No square crops saved.
+Images: instagram.com/p/<code>/media/?size=l for the first 19 photos; full-size Instagram CDN images for later additions. Full portrait originals. No square crops saved.
 
-Kept: 19 solo photos (14 in photos/, 5 in photos/extras/). She is the only person in each frame. No text overlay on kept files.
+Kept: 48 solo photos (31 in photos/, 17 in photos/extras/). She is the only person in each frame. No text overlay on kept files.
 
 photos/hero-01.jpg — DV_E6ktE2OC slide DV_EeXqk9Kw — 1080x1440 — chosen hero, first slide of the carousel, pink top and white shorts, gym.
 photos/hero-02-pink-top-back-view-DV_EeaIkz3h.jpg — DV_E6ktE2OC slide DV_EeaIkz3h — 1080x1440 — back view, same outfit.
@@ -23,5 +23,35 @@ photos/extras/extra-watch-and-trainers-DcqcIUrtaCp.jpg — DcqcJKkDURZ slide Dcq
 photos/extras/extra-recovery-knee-brace-DcQjQHbDUpy.jpg — DcQnzfXDR34 slide DcQjQHbDUpy — 720x960 — knee brace.
 photos/extras/extra-recovery-leg-cast-DcQjQQZtHkI.jpg — DcQnzfXDR34 slide DcQjQQZtHkI — 914x1218 — bandaged leg.
 photos/extras/extra-recovery-crutches-DcQjQKbDabf.jpg — DcQnzfXDR34 slide DcQjQKbDabf — 656x874 — on crutches.
+
+photos/action-03-running-selfie-grey-Dc9IMkJNDFd.jpg — Dc9JF5XDaIr slide 2 (Dc9IMkJNDFd) — 3023x4030 — Solo outdoor running selfie, grey zip top and grey shorts.
+photos/extras/extra-torso-watch-street-Dc9IMp1t-Lg.jpg — Dc9JF5XDaIr slide 3 (Dc9IMp1t-Lg) — 3024x4032 — Close-up of her torso and wristwatch while standing on the street.
+photos/extras/extra-torso-navy-Dc9IMtZtXpX.jpg — Dc9JF5XDaIr slide 4 (Dc9IMtZtXpX) — 3024x4032 — Close-up of her torso in a navy sports bra and navy flared trousers.
+photos/training-06-squat-rack-mirror-Dc9INDVNvsw.jpg — Dc9JF5XDaIr slide 9 (Dc9INDVNvsw) — 3072x4096 — Solo gym mirror selfie framed through a squat rack, black top and light shorts. Small lettering on the rack.
+photos/action-04-elliptical-pink-shorts-DbA68N7NV91.jpg — DbA6_HwDTNK slide 4 (DbA68N7NV91) — 3024x4032 — Solo gym selfie on a cardio machine, headphones, black top and pink shorts. Slight motion softness.
+photos/action-05-running-selfie-white-DbA68zENMwP.jpg — DbA6_HwDTNK slide 6 (DbA68zENMwP) — 3024x4032 — Solo running selfie on a residential road, white top and white shorts, holding a bottle.
+photos/extras/extra-car-seat-watch-DbA69wKNAlW.jpg — DbA6_HwDTNK slide 9 (DbA69wKNAlW) — 3024x4032 — POV in a car passenger seat, showing her legs and wristwatch.
+photos/extras/extra-torso-black-home-DbA6-XRt6RI.jpg — DbA6_HwDTNK slide 11 (DbA6-XRt6RI) — 3024x4032 — Close-up of her torso at home in a black sports bra and black shorts.
+photos/owner-04-bedroom-mirror-black-back-Dapn6_HNC9v.jpg — DapobbmjWNB slide 1 (Dapn6_HNC9v) — 3072x4096 — Solo bedroom mirror selfie, turned slightly away, black top and black shorts.
+photos/owner-05-bedroom-mirror-black-side-Dapn61htbjQ.jpg — DapobbmjWNB slide 2 (Dapn61htbjQ) — 3072x4096 — Solo bedroom mirror selfie, side profile, black top and black shorts.
+photos/owner-06-bedroom-mirror-black-front-Dapn7JHNeTd.jpg — DapobbmjWNB slide 3 (Dapn7JHNeTd) — 3072x4096 — Solo bedroom mirror selfie, black halter top, black shorts and white socks.
+photos/owner-07-changing-room-pink-shorts-DY7GDLzNzqX.jpg — DY7GE20DRD8 slide 3 (DY7GDLzNzqX) — 3072x4096 — Solo changing-room mirror selfie, purple light, black top and pink shorts.
+photos/extras/extra-watch-sleep-score-DY7GDRlt7fP.jpg — DY7GE20DRD8 slide 4 (DY7GDRlt7fP) — 3024x4032 — Close-up of her wristwatch showing a sleep score, lying on a bed.
+photos/owner-08-outdoor-selfie-black-top-DYczOdTNWne.jpg — DYczQOSjUx0 slide 1 (DYczOdTNWne) — 3024x4032 — Solo outdoor selfie beside a car, black long-sleeved top, blue sky and hedges.
+photos/extras/extra-treadmill-torso-lime-DYczOsGNTxf.jpg — DYczQOSjUx0 slide 2 (DYczOsGNTxf) — 3024x4032 — Close-up torso shot on a treadmill, black top and lime shorts.
+photos/extras/extra-treadmill-watch-DYczPGbNZ37.jpg — DYczQOSjUx0 slide 4 (DYczPGbNZ37) — 3024x4032 — Close-up of her wristwatch on a treadmill, lime shorts below.
+photos/extras/extra-gym-torso-pink-shorts-DYczPTwtL4-.jpg — DYczQOSjUx0 slide 6 (DYczPTwtL4-) — 3024x4032 — Close overhead gym shot from the nose down, black top and pink shorts.
+photos/extras/extra-sauna-legs-DYczPSbNykm.jpg — DYczQOSjUx0 slide 7 (DYczPSbNykm) — 3024x4032 — Solo POV of her legs in a wooden sauna.
+photos/owner-09-fitness-studio-headset-DYczPbatrJy.jpg — DYczQOSjUx0 slide 8 (DYczPbatrJy) — 3024x4032 — Solo selfie in an empty fitness studio, wearing a headset microphone and black top. Permanent wall signage behind her.
+photos/owner-10-outdoor-selfie-black-lime-DXzXiBeDVy7.jpg — DXzXkG_Dbuq slide 4 (DXzXiBeDVy7) — 1440x1920 — Solo outdoor selfie, black sports bra and lime shorts, arms crossed.
+photos/action-06-woodland-walk-purple-DXzXifNjVvK.jpg — DXzXkG_Dbuq slide 5 (DXzXifNjVvK) — 1440x1920 — Solo selfie on a woodland path, purple sleeves and black weighted vest.
+photos/action-07-gym-floor-selfie-DXzXihGjcHh.jpg — DXzXkG_Dbuq slide 6 (DXzXihGjcHh) — 1440x1920 — Solo sunlit selfie on the gym floor, white sports bra and pink shorts.
+photos/owner-11-bedroom-mirror-pink-DXzXinmDUOM.jpg — DXzXkG_Dbuq slide 7 (DXzXinmDUOM) — 1440x1920 — Solo bedroom mirror selfie, white sports bra and pink shorts.
+photos/extras/extra-blue-light-gym-mirror-DXzXirdDU9v.jpg — DXzXkG_Dbuq slide 9 (DXzXirdDU9v) — 1242x1656 — Mirror selfie in a dim gym under strong blue light; dark and lower resolution.
+photos/extras/extra-watch-outdoor-DXzXixAjXRP.jpg — DXzXkG_Dbuq slide 10 (DXzXixAjXRP) — 1440x1920 — Close-up of her wristwatch outdoors, black shorts and white trainers.
+photos/owner-12-bedroom-mirror-white-shorts-DXzXi1wDUsu.jpg — DXzXkG_Dbuq slide 13 (DXzXi1wDUsu) — 1440x1920 — Solo bedroom mirror selfie, black sports bra and white shorts; a black dog lies on the bed.
+photos/extras/extra-bedroom-mirror-dark-olive-DU8fwRgDayZ.jpg — DU8fwW6jYN1 slide 1 (DU8fwRgDayZ) — 1440x1920 — Bedroom mirror selfie, white top and olive shorts; darker than the other shots in this carousel.
+photos/owner-13-bedroom-mirror-olive-side-DU8fwRijXRU.jpg — DU8fwW6jYN1 slide 2 (DU8fwRijXRU) — 1440x1920 — Solo bedroom mirror selfie, side view, white sports bra and olive shorts.
+photos/owner-14-bedroom-mirror-olive-front-DU8fwRejXCK.jpg — DU8fwW6jYN1 slide 3 (DU8fwRejXCK) — 1440x1920 — Solo bedroom mirror selfie, front view, white sports bra and olive shorts.
 
 Skipped photos are listed in BRIEF.md.

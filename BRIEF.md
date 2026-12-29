@@ -12,15 +12,14 @@ Personal account linked in her bio: [@sofiatzourou](https://www.instagram.com/so
 
 **Found**
 
-- **19 solo photos** of Sofia only: **14 in `photos/`** plus **5 in `photos/extras/`**. Every file is the full original portrait as posted (not a square grid crop). None of the kept photos has a text or graphic overlay.
+- **48 solo photos** of Sofia only: **31 in `photos/`** plus **17 in `photos/extras/`**. All **35 posts** on @coachedbysof have now been reviewed. Every file is the full original portrait as posted (not a square grid crop). None of the kept photos has a text or graphic overlay.
 - **Hero:** Jack’s post [DV_E6ktE2OC](https://www.instagram.com/p/DV_E6ktE2OC/) is a 4-slide carousel (“glute day fits”). The first slide is solo, so that slide (`DV_EeXqk9Kw`) is `photos/hero-01.jpg`. The other three slides of the same carousel are `hero-02` to `hero-04`.
 - **One video:** `videos/training-session-01.mp4`, the original Instagram MP4 of reel [DbnDxs7tMtQ](https://www.instagram.com/reel/DbnDxs7tMtQ/), copied byte-for-byte, not re-encoded.
 - **Name, qualifications and workplace** from her public Everybody Health & Leisure profile: [everybody.org.uk/sofia-tzourou](https://everybody.org.uk/sofia-tzourou/).
-- **DFYNE** is tagged (`@dfyne.official`) on four workout reels. **No discount code** was found.
+- **DFYNE** is tagged (`@dfyne.official`) in the captions of 9 posts. **No discount code** was found.
 
 **Not found — gaps (do not invent these)**
 
-- **13 of her 35 posts were not reachable.** The public profile says **35 posts**. Logged-out Instagram only serves the newest 12 grid posts, and following related posts reached **22** of them (the oldest of those is 17 Mar 2026, `DV_E6ktE2OC`). The logged-out “next page” request returned HTTP 403. The older ~13 posts were not downloaded, so a solo photo on one of them would be missing. Getting them needs the signed-in Instagram browser to scroll the profile grid. I could not drive that browser from here.
 - **No bio link.** No Linktree, Google Form, booking link or website on @coachedbysof. The bio only tags her personal account. No “DM me” line either.
 - **No discount code** and no affiliate URL.
 - **No logo** and no brand typeface.
@@ -43,7 +42,7 @@ Personal account linked in her bio: [@sofiatzourou](https://www.instagram.com/so
 | Followers | **1,021** followers, **834** following, **35** posts (public profile, 29 Dec 2026). An embedded profile object showed following as 818; the public count used here is 834. |
 | Bio text | `@sofiatzourou` / `personal trainer` / `everything fitness❤️‍🔥💕🫶🏼✨` |
 | Bio links | None. No Linktree, Google Form, booking link, or “DM me”. |
-| Affiliates | Tags `@dfyne.official` on reels DYAZcbFtYeF, DYkg1nTtJxT, DbnDxs7tMtQ and DdHiPeRtZSf. No code. |
+| Affiliates | Tags `@dfyne.official` on reels DYAZcbFtYeF, DYkg1nTtJxT, DbnDxs7tMtQ and DdHiPeRtZSf, and on posts DapobbmjWNB, DWUYqOSDa_K, DWCGuwpkzD5, DU8fwW6jYN1, DUq5X4XDRE6. No code. |
 
 Story from her own caption on [DcQnzfXDR34](https://www.instagram.com/p/DcQnzfXDR34/) (“MY FITNESS JOURNEY”): started taekwondo at 7 in Greece, moved to the UK, competed internationally and made the GBR Junior National Team, ruptured her left ACL at 14 and later her right ACL, left competitive taekwondo, now coaches others, training for her second HYROX and has her first marathon next year.
 
@@ -51,11 +50,11 @@ Story from her own caption on [DcQnzfXDR34](https://www.instagram.com/p/DcQnzfXD
 
 ## Photos
 
-Downloaded from `instagram.com/p/<code>/media/?size=l` (Instagram’s large still for that slide). All kept files are portrait JPEGs. Post dates are decoded from the shortcode (UTC, accurate to the day).
+Downloaded from `instagram.com/p/<code>/media/?size=l` (Instagram’s large still for that slide) for the first 19 photos, and as full-size images from Instagram’s CDN for the 29 added later. All kept files are portrait JPEGs. Post dates are decoded from the shortcode (UTC, accurate to the day).
 
-**19 solo photos.** 14 main + 5 extras.
+**48 solo photos.** 31 main + 17 extras.
 
-### Main photos (14)
+### Main photos (31)
 
 | File | Source | Date | Size | What it shows |
 |---|---|---|---|---|
@@ -73,8 +72,25 @@ Downloaded from `instagram.com/p/<code>/media/?size=l` (Instagram’s large stil
 | `photos/training-03-treadmill-watch-DeHlZL_tNO0.jpg` | [DeHoRkMjcVe](https://www.instagram.com/p/DeHoRkMjcVe/), slide `DeHlZL_tNO0` | 05 Oct 2026 | 1080×1440 | Solo POV, watch on wrist, treadmill. Face not in frame. |
 | `photos/training-04-bike-watch-pink-top-DgFOJ9TtfSO.jpg` | [DgFO36XDexy](https://www.instagram.com/p/DgFO36XDexy/), slide `DgFOJ9TtfSO` | 23 Nov 2026 | 1080×1440 | Solo POV on a bike, pink top, watch. Face not in frame. |
 | `photos/training-05-bike-watch-black-shorts-DgFOKEntRy4.jpg` | [DgFO36XDexy](https://www.instagram.com/p/DgFO36XDexy/), slide `DgFOKEntRy4` | 23 Nov 2026 | 1080×1440 | Solo POV on a bike, black shorts, watch. Face not in frame. |
+| `photos/action-03-running-selfie-grey-Dc9IMkJNDFd.jpg` | [Dc9JF5XDaIr](https://www.instagram.com/p/Dc9JF5XDaIr/), slide 2 (`Dc9IMkJNDFd`) | 06 Sep 2026 | 3023×4030 | Solo outdoor running selfie, grey zip top and grey shorts. |
+| `photos/training-06-squat-rack-mirror-Dc9INDVNvsw.jpg` | [Dc9JF5XDaIr](https://www.instagram.com/p/Dc9JF5XDaIr/), slide 9 (`Dc9INDVNvsw`) | 06 Sep 2026 | 3072×4096 | Solo gym mirror selfie framed through a squat rack, black top and light shorts. Small lettering on the rack. |
+| `photos/action-04-elliptical-pink-shorts-DbA68N7NV91.jpg` | [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/), slide 4 (`DbA68N7NV91`) | 20 Jul 2026 | 3024×4032 | Solo gym selfie on a cardio machine, headphones, black top and pink shorts. Slight motion softness. |
+| `photos/action-05-running-selfie-white-DbA68zENMwP.jpg` | [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/), slide 6 (`DbA68zENMwP`) | 20 Jul 2026 | 3024×4032 | Solo running selfie on a residential road, white top and white shorts, holding a bottle. |
+| `photos/owner-04-bedroom-mirror-black-back-Dapn6_HNC9v.jpg` | [DapobbmjWNB](https://www.instagram.com/p/DapobbmjWNB/), slide 1 (`Dapn6_HNC9v`) | 11 Jul 2026 | 3072×4096 | Solo bedroom mirror selfie, turned slightly away, black top and black shorts. |
+| `photos/owner-05-bedroom-mirror-black-side-Dapn61htbjQ.jpg` | [DapobbmjWNB](https://www.instagram.com/p/DapobbmjWNB/), slide 2 (`Dapn61htbjQ`) | 11 Jul 2026 | 3072×4096 | Solo bedroom mirror selfie, side profile, black top and black shorts. |
+| `photos/owner-06-bedroom-mirror-black-front-Dapn7JHNeTd.jpg` | [DapobbmjWNB](https://www.instagram.com/p/DapobbmjWNB/), slide 3 (`Dapn7JHNeTd`) | 11 Jul 2026 | 3072×4096 | Solo bedroom mirror selfie, black halter top, black shorts and white socks. |
+| `photos/owner-07-changing-room-pink-shorts-DY7GDLzNzqX.jpg` | [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/), slide 3 (`DY7GDLzNzqX`) | 29 May 2026 | 3072×4096 | Solo changing-room mirror selfie, purple light, black top and pink shorts. |
+| `photos/owner-08-outdoor-selfie-black-top-DYczOdTNWne.jpg` | [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/), slide 1 (`DYczOdTNWne`) | 17 May 2026 | 3024×4032 | Solo outdoor selfie beside a car, black long-sleeved top, blue sky and hedges. |
+| `photos/owner-09-fitness-studio-headset-DYczPbatrJy.jpg` | [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/), slide 8 (`DYczPbatrJy`) | 17 May 2026 | 3024×4032 | Solo selfie in an empty fitness studio, wearing a headset microphone and black top. Permanent wall signage behind her. |
+| `photos/owner-10-outdoor-selfie-black-lime-DXzXiBeDVy7.jpg` | [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/), slide 4 (`DXzXiBeDVy7`) | 01 May 2026 | 1440×1920 | Solo outdoor selfie, black sports bra and lime shorts, arms crossed. |
+| `photos/action-06-woodland-walk-purple-DXzXifNjVvK.jpg` | [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/), slide 5 (`DXzXifNjVvK`) | 01 May 2026 | 1440×1920 | Solo selfie on a woodland path, purple sleeves and black weighted vest. |
+| `photos/action-07-gym-floor-selfie-DXzXihGjcHh.jpg` | [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/), slide 6 (`DXzXihGjcHh`) | 01 May 2026 | 1440×1920 | Solo sunlit selfie on the gym floor, white sports bra and pink shorts. |
+| `photos/owner-11-bedroom-mirror-pink-DXzXinmDUOM.jpg` | [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/), slide 7 (`DXzXinmDUOM`) | 01 May 2026 | 1440×1920 | Solo bedroom mirror selfie, white sports bra and pink shorts. |
+| `photos/owner-12-bedroom-mirror-white-shorts-DXzXi1wDUsu.jpg` | [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/), slide 13 (`DXzXi1wDUsu`) | 01 May 2026 | 1440×1920 | Solo bedroom mirror selfie, black sports bra and white shorts; a black dog lies on the bed. |
+| `photos/owner-13-bedroom-mirror-olive-side-DU8fwRijXRU.jpg` | [DU8fwW6jYN1](https://www.instagram.com/p/DU8fwW6jYN1/), slide 2 (`DU8fwRijXRU`) | 19 Feb 2026 | 1440×1920 | Solo bedroom mirror selfie, side view, white sports bra and olive shorts. |
+| `photos/owner-14-bedroom-mirror-olive-front-DU8fwRejXCK.jpg` | [DU8fwW6jYN1](https://www.instagram.com/p/DU8fwW6jYN1/), slide 3 (`DU8fwRejXCK`) | 19 Feb 2026 | 1440×1920 | Solo bedroom mirror selfie, front view, white sports bra and olive shorts. |
 
-### Extras (5)
+### Extras (17)
 
 Solo, but weaker for a homepage: recovery close-ups, or watch/detail shots. Recovery shots are lower resolution than the 1080×1440 originals, but they are portrait originals, not square crops.
 
@@ -85,6 +101,18 @@ Solo, but weaker for a homepage: recovery close-ups, or watch/detail shots. Reco
 | `photos/extras/extra-recovery-knee-brace-DcQjQHbDUpy.jpg` | DcQnzfXDR34, slide `DcQjQHbDUpy` | 720×960 | Solo close-up of a braced/taped knee. |
 | `photos/extras/extra-recovery-leg-cast-DcQjQQZtHkI.jpg` | DcQnzfXDR34, slide `DcQjQQZtHkI` | 914×1218 | Solo close-up of a bandaged leg. |
 | `photos/extras/extra-recovery-crutches-DcQjQKbDabf.jpg` | DcQnzfXDR34, slide `DcQjQKbDabf` | 656×874 | Solo, her on crutches outdoors after injury. Soft / lower resolution. |
+| `photos/extras/extra-torso-watch-street-Dc9IMp1t-Lg.jpg` | [Dc9JF5XDaIr](https://www.instagram.com/p/Dc9JF5XDaIr/), slide 3 (`Dc9IMp1t-Lg`) | 3024×4032 | Close-up of her torso and wristwatch while standing on the street. |
+| `photos/extras/extra-torso-navy-Dc9IMtZtXpX.jpg` | [Dc9JF5XDaIr](https://www.instagram.com/p/Dc9JF5XDaIr/), slide 4 (`Dc9IMtZtXpX`) | 3024×4032 | Close-up of her torso in a navy sports bra and navy flared trousers. |
+| `photos/extras/extra-car-seat-watch-DbA69wKNAlW.jpg` | [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/), slide 9 (`DbA69wKNAlW`) | 3024×4032 | POV in a car passenger seat, showing her legs and wristwatch. |
+| `photos/extras/extra-torso-black-home-DbA6-XRt6RI.jpg` | [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/), slide 11 (`DbA6-XRt6RI`) | 3024×4032 | Close-up of her torso at home in a black sports bra and black shorts. |
+| `photos/extras/extra-watch-sleep-score-DY7GDRlt7fP.jpg` | [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/), slide 4 (`DY7GDRlt7fP`) | 3024×4032 | Close-up of her wristwatch showing a sleep score, lying on a bed. |
+| `photos/extras/extra-treadmill-torso-lime-DYczOsGNTxf.jpg` | [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/), slide 2 (`DYczOsGNTxf`) | 3024×4032 | Close-up torso shot on a treadmill, black top and lime shorts. |
+| `photos/extras/extra-treadmill-watch-DYczPGbNZ37.jpg` | [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/), slide 4 (`DYczPGbNZ37`) | 3024×4032 | Close-up of her wristwatch on a treadmill, lime shorts below. |
+| `photos/extras/extra-gym-torso-pink-shorts-DYczPTwtL4-.jpg` | [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/), slide 6 (`DYczPTwtL4-`) | 3024×4032 | Close overhead gym shot from the nose down, black top and pink shorts. |
+| `photos/extras/extra-sauna-legs-DYczPSbNykm.jpg` | [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/), slide 7 (`DYczPSbNykm`) | 3024×4032 | Solo POV of her legs in a wooden sauna. |
+| `photos/extras/extra-blue-light-gym-mirror-DXzXirdDU9v.jpg` | [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/), slide 9 (`DXzXirdDU9v`) | 1242×1656 | Mirror selfie in a dim gym under strong blue light; dark and lower resolution. |
+| `photos/extras/extra-watch-outdoor-DXzXixAjXRP.jpg` | [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/), slide 10 (`DXzXixAjXRP`) | 1440×1920 | Close-up of her wristwatch outdoors, black shorts and white trainers. |
+| `photos/extras/extra-bedroom-mirror-dark-olive-DU8fwRgDayZ.jpg` | [DU8fwW6jYN1](https://www.instagram.com/p/DU8fwW6jYN1/), slide 1 (`DU8fwRgDayZ`) | 1440×1920 | Bedroom mirror selfie, white top and olive shorts; darker than the other shots in this carousel. |
 
 ### Skipped photos
 
@@ -131,6 +159,60 @@ From the 22 posts I could open, I reviewed 53 photo slides (carousel slides incl
 
 **Carousel video slides** (not photos, and not used, because only one video was requested): `DcqcHxcDXHh`, `DeHlY0BDYb6`, `DeHlYkCjaXR`, `DgFOKtBjXYn`, `DgFOKnCjWej`, `DgFOKQKjXJ6`, `DgFOLKeDTfH`.
 
+**Additional review: 13 remaining posts**
+
+The 13 remaining posts contained 76 slides. 29 were added (17 main, 12 extras) and 47 were skipped. No duplicates of existing photos were found. Every eligible candidate downloaded successfully.
+
+| Post | Slide | Reason skipped |
+|---|---|---|
+| [Dc9JF5XDaIr](https://www.instagram.com/p/Dc9JF5XDaIr/) | 1 | Not a photo showing Sofia only. People in background. |
+| [Dc9JF5XDaIr](https://www.instagram.com/p/Dc9JF5XDaIr/) | 5 | Other people in background, found on close inspection. Another person is visible on the upper balcony behind her. |
+| [Dc9JF5XDaIr](https://www.instagram.com/p/Dc9JF5XDaIr/) | 6 | Text overlay or screenshot. Race ticket/order screenshot. |
+| [Dc9JF5XDaIr](https://www.instagram.com/p/Dc9JF5XDaIr/) | 7 | Not a photo showing Sofia only. Another person with several background people. |
+| [Dc9JF5XDaIr](https://www.instagram.com/p/Dc9JF5XDaIr/) | 8 | Not a photo showing Sofia only. Another person's legs and arm in foreground; treadmill display. |
+| [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/) | 1 | Not a photo showing Sofia only. Two women plus background people. |
+| [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/) | 2 | Text overlay or screenshot. Tablet and planner; no person. |
+| [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/) | 3 | Not a photo showing Sofia only. Food; no person; partial feet, small markings. |
+| [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/) | 5 | Not a photo showing Sofia only. Gym interior with people; GYM KING HYROX sign. |
+| [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/) | 7 | Video; the pack keeps only its one existing video. Video of Sofia; another person's arm visible at edge in sampled frames. |
+| [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/) | 8 | Other people in background, found on close inspection. Other gym-goers are visible behind the dumbbell rack on the right. |
+| [DbA6_HwDTNK](https://www.instagram.com/p/DbA6_HwDTNK/) | 10 | Not a photo showing Sofia only. Treadmill screen and background people. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 1 | Not a photo showing Sofia only. Couple. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 2 | Not a photo showing Sofia only. Sofia and other reflected people; HYROX lettering on mirror. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 5 | Not a photo showing Sofia only. Hand and tablet; unclear whether only Sofia; tablet text. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 6 | Not a photo showing Sofia only. Another person's legs. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 7 | Not a photo showing Sofia only. Cookies with other people partly visible. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 8 | Video; the pack keeps only its one existing video. Video with another person. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 9 | Not a photo showing Sofia only. Restaurant with other people. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 10 | Not a photo showing Sofia only. Food. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 11 | Not a photo showing Sofia only. Couple and crowd; HYROX Cardiff sign. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 12 | Not a photo showing Sofia only. HYROX sign; distant people. |
+| [DY7GE20DRD8](https://www.instagram.com/p/DY7GE20DRD8/) | 13 | Not a photo showing Sofia only. Another person faintly visible at right edge. |
+| [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/) | 3 | Text overlay or screenshot. Workout screenshot. |
+| [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/) | 5 | Not a photo showing Sofia only. Food. |
+| [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/) | 9 | Not a photo showing Sofia only. Gym background people. |
+| [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/) | 10 | Not a photo showing Sofia only. Food. |
+| [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/) | 11 | Not a photo showing Sofia only. Another person's legs; supermarket products. |
+| [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/) | 12 | Video; the pack keeps only its one existing video. Video shows a man and Sofia separately. |
+| [DYczQOSjUx0](https://www.instagram.com/p/DYczQOSjUx0/) | 13 | Not a photo showing Sofia only. Food. |
+| [DX4_NPdjUZE](https://www.instagram.com/p/DX4_NPdjUZE/) | 1 | Not a photo showing Sofia only. Couple and background people; HYROX Cardiff sign. |
+| [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/) | 1 | Other people in background, found on close inspection. Another gym-goer is visible behind the dumbbell rack, and a reflection of another person appears on the right. |
+| [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/) | 2 | Not a photo showing Sofia only. Other gym-goers. |
+| [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/) | 3 | Not a photo showing Sofia only. Group. |
+| [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/) | 8 | Not a photo showing Sofia only. Partner and gym-goers. |
+| [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/) | 11 | Not a photo showing Sofia only. Food. |
+| [DXzXkG_Dbuq](https://www.instagram.com/p/DXzXkG_Dbuq/) | 12 | Video; the pack keeps only its one existing video. Video with other people. |
+| [DWo3gQSDZmt](https://www.instagram.com/p/DWo3gQSDZmt/) | 1 | Text overlay or screenshot. Overlay: A day on my plate. |
+| [DWo3gQSDZmt](https://www.instagram.com/p/DWo3gQSDZmt/) | 2 | Text overlay or screenshot. Food with overlay. |
+| [DWo3gQSDZmt](https://www.instagram.com/p/DWo3gQSDZmt/) | 3 | Text overlay or screenshot. Food with overlay. |
+| [DWo3gQSDZmt](https://www.instagram.com/p/DWo3gQSDZmt/) | 4 | Text overlay or screenshot. Snack with overlay; hand in car. |
+| [DWo3gQSDZmt](https://www.instagram.com/p/DWo3gQSDZmt/) | 5 | Text overlay or screenshot. Food with overlay. |
+| [DWo3gQSDZmt](https://www.instagram.com/p/DWo3gQSDZmt/) | 6 | Text overlay or screenshot. Food with overlay. |
+| [DWUYqOSDa_K](https://www.instagram.com/p/DWUYqOSDa_K/) | 1 | Video; the pack keeps only its one existing video. Overlay: My kind of therapy. |
+| [DWCGuwpkzD5](https://www.instagram.com/p/DWCGuwpkzD5/) | 1 | Video; the pack keeps only its one existing video. Overlay captions on some frames. |
+| [DVRiKW4jf1O](https://www.instagram.com/p/DVRiKW4jf1O/) | 1 | Video; the pack keeps only its one existing video. Multiple people; overlay captions. |
+| [DUq5X4XDRE6](https://www.instagram.com/p/DUq5X4XDRE6/) | 1 | Video; the pack keeps only its one existing video. Cover overlay: Glute day in 5 exercises. |
+
 ---
 
 ## Video
@@ -149,7 +231,7 @@ Other reels checked and not used: DYAZcbFtYeF (exercise labels throughout), DYkg
 
 ## Affiliate links and discount codes
 
-- **DFYNE** (`@dfyne.official`) is tagged in four reel captions. She does not write a discount code.
+- **DFYNE** (`@dfyne.official`) is tagged in nine post captions. She does not write a discount code.
 - No other brand code found.
 
 See `brand/AFFILIATES.md`.
@@ -158,7 +240,7 @@ See `brand/AFFILIATES.md`.
 
 ## Reviews
 
-No client testimonials found in the captions of the 22 posts I could read. See `reviews/REVIEWS.md`.
+No client testimonials found in the captions of all 35 posts. See `reviews/REVIEWS.md`.
 
 ---
 
@@ -171,6 +253,6 @@ No logo. Colours below are sampled from `photos/hero-01.jpg`, not a published pa
 ## Method notes
 
 - Public Instagram pages were read without posting, liking, following or messaging.
-- Images are the original `media/?size=l` JPEGs, copied as downloaded.
+- Images are the original Instagram JPEGs, copied as downloaded: the first 19 from `media/?size=l`, and the later additions from full-size Instagram CDN images. Every added image was checked with Python and is a full portrait JPEG.
 - The video is the original MP4, copied as downloaded (md5 matched).
-- Older posts: see the gap above. A signed-in scroll of https://www.instagram.com/coachedbysof/ would be needed to list the remaining posts (profile total 35, 22 opened).
+- All 35 posts on @coachedbysof have been reviewed: the initial 22, followed by the remaining 13 listed from the profile grid.
