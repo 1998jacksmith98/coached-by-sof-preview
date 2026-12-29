@@ -1,0 +1,27 @@
+photos/shot-list.txt — Coached by Sof / Sofia Tzourou (@coachedbysof)
+Built 29 Dec 2026 (Europe/London).
+Images: instagram.com/p/<code>/media/?size=l, full portrait originals. No square crops saved.
+
+Kept: 19 solo photos (14 in photos/, 5 in photos/extras/). She is the only person in each frame. No text overlay on kept files.
+
+photos/hero-01.jpg — DV_E6ktE2OC slide DV_EeXqk9Kw — 1080x1440 — chosen hero, first slide of the carousel, pink top and white shorts, gym.
+photos/hero-02-pink-top-back-view-DV_EeaIkz3h.jpg — DV_E6ktE2OC slide DV_EeaIkz3h — 1080x1440 — back view, same outfit.
+photos/hero-03-pink-top-full-length-DV_EecvE1dF.jpg — DV_E6ktE2OC slide DV_EecvE1dF — 1080x1440 — full length, same outfit.
+photos/hero-04-pink-top-side-flex-DV_Eee0E2kc.jpg — DV_E6ktE2OC slide DV_Eee0E2kc — 1080x1440 — side flex, same outfit.
+photos/owner-01-taekwondo-portrait-DcQjQQYtdxk.jpg — DcQnzfXDR34 slide DcQjQQYtdxk — 1080x1440 — taekwondo portrait.
+photos/owner-02-changing-room-mirror-DeHlY84tf4f.jpg — DeHoRkMjcVe slide DeHlY84tf4f — 1080x1440 — changing-room mirror selfie.
+photos/owner-03-running-selfie-street-DgFOKcLtXY_.jpg — DgFO36XDexy slide DgFOKcLtXY_ — 1080x1440 — running selfie, street.
+photos/action-01-elliptical-selfie-DcqcIBttRba.jpg — DcqcJKkDURZ slide DcqcIBttRba — 1080x1440 — gym selfie, headphones.
+photos/action-02-running-selfie-road-DcQjQTWNrlb.jpg — DcQnzfXDR34 slide DcQjQTWNrlb — 1080x1440 — running selfie, road.
+photos/training-01-treadmill-pov-orange-shorts-Dca9616N3t9.jpg — Dca-BXtjZSw slide Dca9616N3t9 — 1080x1440 — treadmill POV, orange shorts.
+photos/training-02-treadmill-lime-shorts-DcqcIpFNF8C.jpg — DcqcJKkDURZ slide DcqcIpFNF8C — 1080x1440 — treadmill POV, lime shorts.
+photos/training-03-treadmill-watch-DeHlZL_tNO0.jpg — DeHoRkMjcVe slide DeHlZL_tNO0 — 1080x1440 — treadmill POV, watch.
+photos/training-04-bike-watch-pink-top-DgFOJ9TtfSO.jpg — DgFO36XDexy slide DgFOJ9TtfSO — 1080x1440 — bike POV, pink top.
+photos/training-05-bike-watch-black-shorts-DgFOKEntRy4.jpg — DgFO36XDexy slide DgFOKEntRy4 — 1080x1440 — bike POV, black shorts.
+photos/extras/extra-watch-sleep-score-Dca965jNg1G.jpg — Dca-BXtjZSw slide Dca965jNg1G — 1080x1440 — watch close-up.
+photos/extras/extra-watch-and-trainers-DcqcIUrtaCp.jpg — DcqcJKkDURZ slide DcqcIUrtaCp — 1080x1440 — watch and trainers.
+photos/extras/extra-recovery-knee-brace-DcQjQHbDUpy.jpg — DcQnzfXDR34 slide DcQjQHbDUpy — 720x960 — knee brace.
+photos/extras/extra-recovery-leg-cast-DcQjQQZtHkI.jpg — DcQnzfXDR34 slide DcQjQQZtHkI — 914x1218 — bandaged leg.
+photos/extras/extra-recovery-crutches-DcQjQKbDabf.jpg — DcQnzfXDR34 slide DcQjQKbDabf — 656x874 — on crutches.
+
+Skipped photos are listed in BRIEF.md.
